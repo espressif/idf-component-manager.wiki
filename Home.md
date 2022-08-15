@@ -44,7 +44,7 @@ It's also recommended to include documentation and license information with the 
 ### Version
 
 Version format mainly follows specs of [Semantic Versioning 2.0.0
-](https://semver.org/spec/v2.0.0.html) with one extension, `revision` part. You can use revision to create components from third-party libraries that have versions like `a.b.c`. You can add one more section separated by tilda to the version to allow releasing multiple versions of a component while still keeping the original library version. I.e., for a library with version `1.2.3` a component version can be `1.2.3~1`.
+](https://semver.org/spec/v2.0.0.html) with one extension, `revision` part. You can use revision to create components from third-party libraries that have versions like `a.b.c`. You can add one more section separated by tilde to the version to allow releasing multiple versions of a component while still keeping the original library version. I.e., for a library with version `1.2.3` a component version can be `1.2.3~1`.
 
 ### Documenting components
 
@@ -135,7 +135,7 @@ It's also possible to remove version from the manifest at all and pass it with C
 
 Github Action to upload components to the registry is available as part of Espressif's GitHub actions: [https://github.com/espressif/upload-components-ci-action](https://github.com/espressif/upload-components-ci-action)
 
-## Athentication in the registry using environment variables
+## Authentication in the registry using environment variables
 
 To run a command that changes data in the registry like `upload-component` an authentication token should be provided. The most common way is to set an environment variable `IDF_COMPONENT_API_TOKEN`.
 
@@ -143,7 +143,7 @@ To upload a component to a non-default registry a `DEFAULT_COMPONENT_SERVICE_URL
 
 **NB**: staging and production use different access tokens
 
-## Athentication in the registry with the config file
+## Authentication in the registry with the config file
 
 It's also possible to save the access token to the config file. It has to be named `idf_component_manager.yml` and place in the directory with ESP-IDF tools. By default, it is `~/.espressif` on macOS and Linux and `C:/Users/username/.espressif` on Windows. This directory can be changed by setting `IDF_TOOLS_PATH` environment variable.
 

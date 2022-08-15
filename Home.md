@@ -1,0 +1,1 @@
+[[Uploading components to the registry]]

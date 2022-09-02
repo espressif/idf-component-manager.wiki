@@ -46,49 +46,6 @@ It's also recommended to include documentation and license information with the 
 Version format mainly follows specs of [Semantic Versioning 2.0.0
 ](https://semver.org/spec/v2.0.0.html) with one extension, `revision` part. You can use revision to create components from third-party libraries that have versions like `a.b.c`. You can add one more section separated by tilde to the version to allow releasing multiple versions of a component while still keeping the original library version. I.e., for a library with version `1.2.3` a component version can be `1.2.3~1`.
 
-## Requirement specifications format
-
-For versions on the web service component manager mainly follows [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) specification. However, this specification doesn't tell how ranges of values should be represented, so the component manager accepts requirement specifications in a few different formats, to work in most cases:
-
-### Exact version 
-
-If your project or component depends on the exact version of some other component:
-
-- `1.0.0`
-- `=1.0.0`
-- `==1.0.0`
-
-### Pre-release versions 
-
-Pre-release versions won't satisfy regular specs.  I.E. version `0.1.1-alpha2` won't satisfy `0.1.1` requirement/
-
-
-### Build numbers
-
-Build numbers are equivalents to the regular requirements. I.e. version `0.1.1+210119001` will satisfy `0.1.1` requirement.
-
-
-### Version range
-
-To specify ranges of versions you can use 
-
-For example: `>=0.2.0,<0.5.0`. This requirement will be satisfied by versions `0.2.0` and `0.4.34`, but won't be satisfied by `0.1.19` and `0.5.0`.
-
-### Fixed bugfix or minor version:
-
-If you want to restrict the requirement to any bugfix version with fixed minor and major default syntax will be `>=1.2.0,<1.3.0`. In this case, few alternatives are available:
-
-- `~1.2.0` or `~1.2`
-- `~=1.2.0` or `~=1.2`
-- `1.2.x` or `1.2.X`
-- `1.2.*`
-
-Similar to fixed major:
-
-- `>=1.0.0,<2.0.0`
-- `^1.0.0`, `^1.0` or `^1`
-- `1.x`
-- `1.*`
 
 
 ### Documenting components
@@ -219,3 +176,48 @@ All `idf.py` subcommands that work with the component registry accept `--service
 ```plaintext
 idf.py upload-component --service-profile=staging --name=my_component --namespace=espressif
 ```
+
+
+## Requirement specifications format
+
+For versions on the web service component manager mainly follows [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) specification. However, this specification doesn't tell how ranges of values should be represented, so the component manager accepts requirement specifications in a few different formats, to work in most cases:
+
+### Exact version 
+
+If your project or component depends on the exact version of some other component:
+
+- `1.0.0`
+- `=1.0.0`
+- `==1.0.0`
+
+### Pre-release versions 
+
+Pre-release versions won't satisfy regular specs.  I.E. version `0.1.1-alpha2` won't satisfy `0.1.1` requirement/
+
+
+### Build numbers
+
+Build numbers are equivalents to the regular requirements. I.e. version `0.1.1+210119001` will satisfy `0.1.1` requirement.
+
+
+### Version range
+
+To specify ranges of versions you can use 
+
+For example: `>=0.2.0,<0.5.0`. This requirement will be satisfied by versions `0.2.0` and `0.4.34`, but won't be satisfied by `0.1.19` and `0.5.0`.
+
+### Fixed bugfix or minor version:
+
+If you want to restrict the requirement to any bugfix version with fixed minor and major default syntax will be `>=1.2.0,<1.3.0`. In this case, few alternatives are available:
+
+- `~1.2.0` or `~1.2`
+- `~=1.2.0` or `~=1.2`
+- `1.2.x` or `1.2.X`
+- `1.2.*`
+
+Similar to fixed major:
+
+- `>=1.0.0,<2.0.0`
+- `^1.0.0`, `^1.0` or `^1`
+- `1.x`
+- `1.*`

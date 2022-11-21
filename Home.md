@@ -155,7 +155,7 @@ Configurable options:
 
 * `api_token` - Access token to the registry. Required for all operations modifying data in the registry.
 * `default_namespace` - Namespace used for the creation of component or upload of a new version. Default is not set.
-* `service_url` - URL of the component registry API. Default: `https://api.components.espressif.com`
+* `registry_url` - URL of the component registry.  Default: `https://components.espressif.com`
 
 Example `idf_component_manager.yml`:
 
@@ -166,7 +166,7 @@ profiles:
     default_namespace: example
 
   staging:
-    url: https://api.example-service.com
+    registry_url: https://example-service.com
     api_token: my_long_long_token
     default_namespace: my_namespace
 ```

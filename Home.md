@@ -1,1 +1,1 @@
-Please check documentation portal https://docs.espressif.com/projects/idf-component-manager/en/latest/
+Please check the documentation portal https://docs.espressif.com/projects/idf-component-manager/en/latest/

@@ -1,1 +1,1 @@
-Moved to https://docs.espressif.com/projects/idf-component-manager/en/latest/guides/packaging_components.html
+Please check documentation portal https://docs.espressif.com/projects/idf-component-manager/en/latest/
